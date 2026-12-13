@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dorukhan Erdem portfolio</title>
+<meta name="claude:search" content="A formal personal portfolio site for a game developer and engineer. It lists published mobile games with gameplay videos and store links, a C++ rendering engine, AI research projects and publications. It looks like a printed CV: white page, serif type and thin blue section rules.">
+<meta name="description" content="Dorukhan Erdem — game developer and engineer. Published mobile games, graphics programming and AI research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Dorukhan Erdem</h1>
+    <p class="role">Game Developer &amp; Engineer · Kuantech</p>
+    <p class="contact">
+      <a href="mailto:dorukhan.erdem@gmail.com">dorukhan.erdem@gmail.com</a>
+      <span>·</span><a href="https://github.com/Kuanta">github.com/Kuanta</a>
+      <span>·</span>Istanbul, Turkey
+      <span>·</span><a href="cv.pdf">Download CV (PDF)</a>
+    </p>
+    <nav class="scroll">
+      <a href="#about">Profile</a><a href="#games">Games</a><a href="#engine">Engine &amp; graphics</a><a href="#research">Research</a><a href="#publications">Publications</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>Profile</h2>
+  <p>Game developer and engineer with an M.Sc. in Control and Automation Engineering from Istanbul Technical University and two years of Ph.D. study. Since 2018 I have worked across games, real-time graphics and artificial intelligence: as a graphics programmer, as a game developer on a multiplayer mobile title, as a research assistant on a TÜBİTAK deep-learning project, and since 2023 as an independent developer under the Kuantech label.</p>
+  <p>I have designed, built and shipped more than twenty mobile games on Google Play and the App Store, prototyping concepts with global publishers such as Voodoo and MadPixel. My research interests lie where game design meets AI: learning agents, AI in games and interactive learning.</p>
+</section>
+
+<section id="games">
+  <h2>Games</h2>
+  <div class="grid" id="g-games"></div>
+</section>
+
+<section id="engine">
+  <h2>Engine &amp; graphics</h2>
+  <div class="grid big" id="g-engine"></div>
+</section>
+
+<section id="research">
+  <h2>Research &amp; AI projects</h2>
+  <div class="grid big" id="g-research"></div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <ol class="pubs" id="pubs"></ol>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>© <span id="yr"></span> Dorukhan Erdem · Kuantech · <a href="mailto:dorukhan.erdem@gmail.com">dorukhan.erdem@gmail.com</a></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
